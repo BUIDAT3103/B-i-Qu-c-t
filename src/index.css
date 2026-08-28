@@ -1,0 +1,261 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-royal: 'Cinzel', serif;
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Be Vietnam Pro', sans-serif;
+  }
+
+  body {
+    font-family: var(--font-body);
+    background-color: #0f0709;
+    color: #f6edd9;
+    overflow-x: hidden;
+  }
+}
+
+.font-royal {
+  font-family: 'Cinzel Decorative', 'Cinzel', serif;
+}
+
+.font-heading {
+  font-family: 'Playfair Display', 'Cinzel', Georgia, serif;
+}
+
+.font-body {
+  font-family: 'Be Vietnam Pro', system-ui, sans-serif;
+}
+
+/* Gold Gradient and Shimmer */
+.gold-text-shimmer {
+  background: linear-gradient(135deg, #FFF6D1 0%, #E8C15A 35%, #9E741A 65%, #FFE999 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-gradient-bg {
+  background: linear-gradient(135deg, #d4af37 0%, #b8860b 50%, #8b6508 100%);
+}
+
+.gold-border {
+  border: 1px solid rgba(212, 175, 55, 0.45);
+}
+
+.gold-border-rich {
+  border: 2px solid rgba(229, 193, 88, 0.8);
+  box-shadow: 0 0 15px rgba(212, 175, 55, 0.25), inset 0 0 10px rgba(212, 175, 55, 0.15);
+}
+
+/* Khảm xà cừ / Mother of Pearl Iridescent Accent */
+.nacre-glow {
+  background: linear-gradient(120deg, rgba(220, 245, 240, 0.95), rgba(255, 230, 240, 0.9), rgba(220, 235, 255, 0.95), rgba(255, 250, 220, 0.95));
+  background-size: 200% 200%;
+}
+
+.nacre-text {
+  background: linear-gradient(135deg, #e2f4f2 0%, #ffdfeb 30%, #dbeafe 70%, #fef3c7 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Parchment / Royal Scroll Styling */
+.parchment-card {
+  background: radial-gradient(circle at center, #fffdf7 0%, #faf3e1 75%, #ebd9b5 100%);
+  color: #2b170e;
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.5), inset 0 0 40px rgba(184, 134, 11, 0.12);
+  border: 2px solid #c8a355;
+}
+
+.parchment-dark {
+  background: radial-gradient(circle at center, #241117 0%, #1a0b10 75%, #100609 100%);
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+}
+
+/* Vietnamese Royal Seal (Triện Quốc Gia / Chu Phê) */
+.royal-seal {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #b91c1c;
+  color: #b91c1c;
+  background-color: rgba(185, 28, 28, 0.08);
+  font-family: 'Cinzel', serif;
+  font-weight: 800;
+  text-transform: uppercase;
+  border-radius: 4px;
+  transform: rotate(-3deg);
+  box-shadow: 0 0 8px rgba(185, 28, 28, 0.2);
+}
+
+/* Custom Scrollbar for Royal Library Theme */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #15090d;
+}
+::-webkit-scrollbar-thumb {
+  background: #6a461b;
+  border-radius: 4px;
+  border: 1px solid rgba(212, 175, 55, 0.3);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #966629;
+}
+
+/* Animations for Flying Birds, Swaying Bamboo & Imperial Nature */
+@keyframes flyAcross1 {
+  0% {
+    transform: translate(-10vw, 15vh) scale(0.65) rotate(5deg);
+    opacity: 0;
+  }
+  5% {
+    opacity: 0.85;
+  }
+  48% {
+    transform: translate(45vw, 6vh) scale(0.85) rotate(-2deg);
+    opacity: 0.95;
+  }
+  95% {
+    opacity: 0.85;
+  }
+  100% {
+    transform: translate(110vw, 18vh) scale(1.05) rotate(4deg);
+    opacity: 0;
+  }
+}
+
+@keyframes flyAcross2 {
+  0% {
+    transform: translate(-15vw, 32vh) scale(0.5) rotate(-4deg);
+    opacity: 0;
+  }
+  8% {
+    opacity: 0.75;
+  }
+  52% {
+    transform: translate(50vw, 24vh) scale(0.7) rotate(6deg);
+    opacity: 0.85;
+  }
+  92% {
+    opacity: 0.75;
+  }
+  100% {
+    transform: translate(112vw, 36vh) scale(0.8) rotate(-3deg);
+    opacity: 0;
+  }
+}
+
+@keyframes flyAcross3 {
+  0% {
+    transform: translate(110vw, 8vh) scaleX(-1) scale(0.7) rotate(-3deg);
+    opacity: 0;
+  }
+  6% {
+    opacity: 0.8;
+  }
+  50% {
+    transform: translate(48vw, 16vh) scaleX(-1) scale(0.8) rotate(4deg);
+    opacity: 0.9;
+  }
+  94% {
+    opacity: 0.8;
+  }
+  100% {
+    transform: translate(-10vw, 10vh) scaleX(-1) scale(0.9) rotate(-2deg);
+    opacity: 0;
+  }
+}
+
+@keyframes wingFlap {
+  0%, 100% {
+    transform: scaleY(1);
+  }
+  50% {
+    transform: scaleY(-0.55);
+  }
+}
+
+@keyframes bambooSwayLeft {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(3.5deg);
+  }
+}
+
+@keyframes bambooSwayRight {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(-3.5deg);
+  }
+}
+
+@keyframes floralBreathe {
+  0%, 100% {
+    transform: scale(1) rotate(0deg);
+    filter: drop-shadow(0 0 6px rgba(251, 191, 36, 0.2));
+  }
+  50% {
+    transform: scale(1.04) rotate(1.5deg);
+    filter: drop-shadow(0 0 14px rgba(245, 158, 11, 0.45));
+  }
+}
+
+@keyframes eqBar {
+  0%, 100% {
+    height: 4px;
+  }
+  50% {
+    height: 18px;
+  }
+}
+
+.animate-fly-1 {
+  animation: flyAcross1 28s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+.animate-fly-2 {
+  animation: flyAcross2 34s cubic-bezier(0.4, 0, 0.2, 1) infinite 6s;
+}
+
+.animate-fly-3 {
+  animation: flyAcross3 32s cubic-bezier(0.4, 0, 0.2, 1) infinite 14s;
+}
+
+.animate-wing {
+  transform-origin: center;
+  animation: wingFlap 0.7s ease-in-out infinite;
+}
+
+.animate-wing-fast {
+  transform-origin: center;
+  animation: wingFlap 0.5s ease-in-out infinite;
+}
+
+.animate-bamboo-left {
+  transform-origin: bottom left;
+  animation: bambooSwayLeft 7s ease-in-out infinite;
+}
+
+.animate-bamboo-right {
+  transform-origin: bottom right;
+  animation: bambooSwayRight 8.5s ease-in-out infinite;
+}
+
+.animate-floral {
+  animation: floralBreathe 6s ease-in-out infinite;
+}
+
+.eq-bar-1 { animation: eqBar 0.8s ease-in-out infinite; }
+.eq-bar-2 { animation: eqBar 0.6s ease-in-out infinite 0.2s; }
+.eq-bar-3 { animation: eqBar 0.9s ease-in-out infinite 0.4s; }
+.eq-bar-4 { animation: eqBar 0.7s ease-in-out infinite 0.1s; }
+
+

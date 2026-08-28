@@ -1,0 +1,10 @@
+{
+  "name": "Remix Học Văn Không Khó",
+  "description": "Học Văn Không Khó - Ứng dụng Ôn tập Ngữ văn 7 phong cách Thư viện Quốc gia - Giáo viên hướng dẫn: Giáo viên AI",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
